@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>试卷标准化 · 试卷工坊</title><style>
+ *{box-sizing:border-box}html{scroll-padding-top:64px}body{background:#e8eef5;margin:0;color:#1a2744;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+ header{position:sticky;top:0;z-index:3;background:#1a2744;color:white}nav{max-width:1552px;margin:auto;display:flex;align-items:center;gap:24px;padding:0 24px;white-space:nowrap;overflow:auto;height:56px}h1{font-size:16px;margin:0 auto 0 0}a{color:#f4f7fb;font-size:14px;text-decoration:none;display:block;padding:8px 4px;border-bottom:2px solid transparent}b{font:14px Consolas;color:#b7c3d4}a:hover,a:focus{border-color:white}
+ main{max-width:1552px;margin:auto;padding:0 16px}section{margin:16px 0 32px}.diagram-container{overflow-x:auto;background:#f4f7fb;border:1px solid #b7c3d4}svg{display:block;width:100%;min-width:1280px}
+ @media(max-width:1320px){main{padding:0}section{margin:0 0 16px}.diagram-container{border:0}}@media print{@page{size:landscape;margin:4mm}header{display:none}main,section{margin:0;padding:0}section+section{break-before:page}.diagram-container{border:0;overflow:visible}svg{min-width:0;width:100%}body{print-color-adjust:exact}}
+ </style></head><body><header><nav><h1>试卷工坊　/　试卷标准化</h1><a href="#A1"><b>A–01</b> 制卷流程</a><a href="#A2"><b>A–02</b> 代码分工</a><a href="#A3"><b>A–03</b> 排版规则</a></nav></header><main><!-- A1 路径依据（节点 ID 与 draw.io 对应）
+doc → input   scripts/run.py:23, scripts/build_editions.py:178
+pdf → input   scripts/run.py:24, SKILL.md:32
+im → input   scripts/run.py:18, scripts/build_editions.py:179
+input → om   scripts/build_editions.py:179–201
+om → te   scripts/build_editions.py:191–206
+om → st   scripts/build_editions.py:191–206
+te → out   scripts/build_editions.py:218–224
+st → out   scripts/build_editions.py:219–224
+-->
+<section id="A1" aria-label="制卷流程"><div class="diagram-container"><svg viewBox="0 0 1280 720" role="img" aria-labelledby="A1-title A1-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="A1-title">一份原卷，两份试卷</title><desc id="A1-desc">先核对题面和答案，再按教师讲解、学生作答两种用途分别排版。</desc>
+<defs><marker id="A1-arr" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#3d4f72"/></marker></defs>
+<g transform="translate(0 0)" aria-hidden="true"><path d="M40 152v464M64 152v464M88 152v464M112 152v464M136 152v464M160 152v464M184 152v464M208 152v464M232 152v464M256 152v464M280 152v464M304 152v464M328 152v464M352 152v464M376 152v464M400 152v464M424 152v464M448 152v464M472 152v464M496 152v464M520 152v464M544 152v464M568 152v464M592 152v464M616 152v464M640 152v464M664 152v464M688 152v464M712 152v464M736 152v464M760 152v464M784 152v464M808 152v464M832 152v464M856 152v464M880 152v464M904 152v464M928 152v464M952 152v464M976 152v464M1000 152v464M1024 152v464M1048 152v464M1072 152v464M1096 152v464M1120 152v464M1144 152v464M1168 152v464M1192 152v464M1216 152v464M1240 152v464M40 160h1200M40 184h1200M40 208h1200M40 232h1200M40 256h1200M40 280h1200M40 304h1200M40 328h1200M40 352h1200M40 376h1200M40 400h1200M40 424h1200M40 448h1200M40 472h1200M40 496h1200M40 520h1200M40 544h1200M40 568h1200M40 592h1200M40 616h1200" stroke="#b7c3d4" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity=".28"/><path d="M40 152H1240 M40 616H1240 M40 48H1240" stroke="#b7c3d4" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M34 152h12M40 146v12M34 616h12M40 610v12M1234 152h12M1240 146v12M1234 616h12M1240 610v12" stroke="#4a6285" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="40" y="32" font-size="12" font-weight="700" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">PHYSICS EXAM WORKSHOP     /     STANDARDIZER</text>
+<text x="1240" y="32" font-size="12" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷标准化     /     制卷流程</text>
+<text x="40" y="108" font-size="40" font-weight="700" fill="#1a2744" font-family="Noto Serif SC, SimSun, serif" text-anchor="start">一份原卷，两份试卷</text>
+<text x="40" y="136" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">先核对题面和答案，再按教师讲解、学生作答两种用途分别排版。</text>
+<text x="1240" y="108" font-size="40" font-weight="400" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">A  /  01</text>
+<text x="1240" y="136" font-size="12" font-weight="400" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">SHEET   01   OF   03</text>
+<text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
+<text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">程序核对结构和文件一致性。解法、图中关系和打印效果仍需对照原卷复核。</text>
+<text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<path d="M236 248 H256 Q264 248 264 256 V304 Q264 312 272 312 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M236 384 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M236 520 H256 Q264 520 264 512 V464 Q264 456 272 456 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M504 384 H564" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M764 336 H784 Q792 336 792 328 V290 Q792 282 800 282 H824" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M764 432 H784 Q792 432 792 440 V478 Q792 486 800 486 H824" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M1032 282 H1052 Q1060 282 1060 290 V336 Q1060 344 1068 344 H1092" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<path d="M1032 486 H1052 Q1060 486 1060 478 V432 Q1060 424 1068 424 H1092" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
+<g><rect x="40" y="204" width="196" height="88" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(188 220)" aria-hidden="true"><path d="M6 2H21L28 9V30H6Z M21 2V9H28 M10 14H23M10 19H23M10 24H18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="231" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">DOCX</text>
+<text x="56" y="259" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">提取原生图文</text>
+</g>
+<g><rect x="40" y="340" width="196" height="88" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(188 356)" aria-hidden="true"><path d="M5 5H23V29H5Z M10 2H27V24 M9 10H19M9 14H16 M8 24L13 19L16 22L19 18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="367" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">PDF</text>
+<text x="56" y="395" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">逐页识别页型</text>
+</g>
+<g><rect x="40" y="476" width="196" height="88" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(188 492)" aria-hidden="true"><path d="M3 11V4H11 M21 4H29V11 M29 21V28H21 M3 21V28H11 M1 16H31 M10 10H22 M10 22H18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="503" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">IMAGE</text>
+<text x="56" y="531" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">校正照片并识别</text>
+</g>
+<g><rect x="296" y="240" width="208" height="288" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(456 256)" aria-hidden="true"><path d="M3 11V4H11 M21 4H29V11 M29 21V28H21 M3 21V28H11 M1 16H31 M10 10H22 M10 22H18" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="312" y="267" font-size="12" font-weight="700" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">01   /   INPUT</text>
+<text x="312" y="295" font-size="16" font-weight="700" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对原卷与裁图</text>
+<g transform="translate(312 312)" aria-hidden="true"><path d="M0 18V2H18 M134 2H152V18 M0 64V80H18 M134 80H152V64 M22 16H84 M22 28H74 M22 40H80 M22 56H40M48 56H68M22 68H40M48 68H68 M90 64H132L90 32Z M98 64V57H90" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M4 48H148" stroke="#ffffff" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,4"/></g>
+<text x="312" y="434" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核准题号、选项和设问</text>
+<text x="312" y="458" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">比对题图与来源</text>
+<text x="312" y="482" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">整理标注和逐题答案</text>
+<text x="312" y="506" font-size="12" font-weight="400" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">标注.txt  +  答案.json</text>
+</g>
+<g><rect x="564" y="240" width="200" height="288" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(716 256)" aria-hidden="true"><path d="M2 19L7 17L11 27L16 5H30 M19 12H28M19 19H28 M23 22V27" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="580" y="267" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">02   /   OMML</text>
+<text x="580" y="295" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">检查原生公式</text>
+<g transform="translate(580 312)" aria-hidden="true"><path d="M16 33Q21 28 21 36L20 50Q33 39 34 32 M48 36H66M48 45H66 M78 40H132 M115 15C114 9 98 12 100 18C101 23 113 21 111 27C110 32 96 32 96 26 M110 49L103 67Q102 73 112 67 M98 55H117" stroke="#1b4f9c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M0 78H148M0 4H148" stroke="#4a6285" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3,5"/></g>
+<text x="580" y="434" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">查漏标变量与单位</text>
+<text x="580" y="458" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">回读分式和上下标</text>
+<text x="580" y="482" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">比对三份文档的公式</text>
+<text x="580" y="506" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">题面  /  教师版  /  学生版</text>
+</g>
+<g><rect x="824" y="204" width="208" height="156" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(984 220)" aria-hidden="true"><path d="M5 3H20V9M5 3V29H25V19 M10 9H15M10 14H13 M13 24L14 19L26 7L30 11L18 23Z M23 10L27 14" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="840" y="231" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">03 A   /   DOCX</text>
+<text x="840" y="259" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">教师版</text>
+<text x="840" y="290" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">答案和解析随题排</text>
+<text x="840" y="314" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">选择题逐项解释取舍</text>
+<text x="840" y="338" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">允许跨页续排</text>
+</g>
+<g><rect x="824" y="408" width="208" height="156" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(984 424)" aria-hidden="true"><path d="M3 4H28V28H3Z M8 10H11M15 10H23M8 16H11M15 16H23M8 22H11M15 22H23" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="840" y="435" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">03 B   /   DOCX</text>
+<text x="840" y="463" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">学生版</text>
+<text x="840" y="494" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">正文无答案，整题同页</text>
+<text x="840" y="518" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">答题卡另起一页</text>
+<text x="840" y="542" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">按解题过程留作答空间</text>
+</g>
+<g><rect x="1092" y="264" width="148" height="240" fill="#e4edf9" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(1192 280)" aria-hidden="true"><path d="M26 13V28H4V6H20 M10 15L16 21L30 4" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="1108" y="291" font-size="12" font-weight="700" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">04   /   PASS</text>
+<text x="1108" y="319" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">双版验收</text>
+<text x="1108" y="386" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对页码与题图</text>
+<text x="1108" y="410" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">回读解析与空格</text>
+<text x="1108" y="434" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核验文件哈希</text>
+<text x="1108" y="458" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">交付双版文档</text>
+<text x="1108" y="482" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">DOCX  ×  2</text>
+</g>
+</svg></div></section><!-- A2 路径依据（节点 ID 与 draw.io 对应）
+run → build   scripts/run.py:15
+src → build   scripts/build_editions.py:145
+build → input   scripts/build_editions.py:178–180
+build → layout   scripts/build_editions.py:191–206
+build → checks   scripts/build_editions.py:211–224
+input → rep   scripts/build_editions.py:157–183
+layout → rep   scripts/build_editions.py:205–210
+checks → rep   scripts/build_editions.py:218–226
+rep → deliver   scripts/deliver_docx.py:18–44
+-->
+<section id="A2" aria-label="代码分工"><div class="diagram-container"><svg viewBox="0 0 1280 720" role="img" aria-labelledby="A2-title A2-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="A2-title">谁负责生成，谁负责放行</title><desc id="A2-desc">一次制卷产生三份文档。内部题面供比对，只有教师版和学生版进入交付目录。</desc>
+<defs><marker id="A2-arr" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#3d4f72"/></marker></defs>
+<g transform="translate(0 0)" aria-hidden="true"><path d="M40 152v464M64 152v464M88 152v464M112 152v464M136 152v464M160 152v464M184 152v464M208 152v464M232 152v464M256 152v464M280 152v464M304 152v464M328 152v464M352 152v464M376 152v464M400 152v464M424 152v464M448 152v464M472 152v464M496 152v464M520 152v464M544 152v464M568 152v464M592 152v464M616 152v464M640 152v464M664 152v464M688 152v464M712 152v464M736 152v464M760 152v464M784 152v464M808 152v464M832 152v464M856 152v464M880 152v464M904 152v464M928 152v464M952 152v464M976 152v464M1000 152v464M1024 152v464M1048 152v464M1072 152v464M1096 152v464M1120 152v464M1144 152v464M1168 152v464M1192 152v464M1216 152v464M1240 152v464M40 160h1200M40 184h1200M40 208h1200M40 232h1200M40 256h1200M40 280h1200M40 304h1200M40 328h1200M40 352h1200M40 376h1200M40 400h1200M40 424h1200M40 448h1200M40 472h1200M40 496h1200M40 520h1200M40 544h1200M40 568h1200M40 592h1200M40 616h1200" stroke="#b7c3d4" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity=".28"/><path d="M40 152H1240 M40 616H1240 M40 48H1240" stroke="#b7c3d4" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M34 152h12M40 146v12M34 616h12M40 610v12M1234 152h12M1240 146v12M1234 616h12M1240 610v12" stroke="#4a6285" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="40" y="32" font-size="12" font-weight="700" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">PHYSICS EXAM WORKSHOP     /     STANDARDIZER</text>
+<text x="1240" y="32" font-size="12" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷标准化     /     代码分工</text>
+<text x="40" y="108" font-size="40" font-weight="700" fill="#1a2744" font-family="Noto Serif SC, SimSun, serif" text-anchor="start">谁负责生成，谁负责放行</text>
+<text x="40" y="136" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">一次制卷产生三份文档。内部题面供比对，只有教师版和学生版进入交付目录。</text>
+<text x="1240" y="108" font-size="40" font-weight="400" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">A  /  02</text>
+<text x="1240" y="136" font-size="12" font-weight="400" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">SHEET   02   OF   03</text>
+<text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
+<text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">交付程序读取本批次的验收报告。四关未通过或文档改动后哈希不符，都会停止复制。</text>
+<text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<path d="M280 242 H308 Q316 242 316 250 V332 Q316 340 324 340 H352" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M280 432 H352" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M588 320 H616 Q624 320 624 312 V242 Q624 234 632 234 H664" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M588 384 H664" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M588 448 H616 Q624 448 624 456 V526 Q624 534 632 534 H664" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M908 234 H940 Q948 234 948 242 V272 Q948 280 956 280 H988" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M908 384 H940 Q948 384 948 376 V348 Q948 340 956 340 H988" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M908 534 H960 Q968 534 968 526 V370 Q968 362 976 362 H988" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<path d="M1114 380 V456" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
+<g><rect x="40" y="184" width="240" height="116" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(232 200)" aria-hidden="true"><path d="M10 7L2 16L10 25M22 7L30 16L22 25M19 3L13 29" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="211" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">ENTRY   /   01</text>
+<text x="56" y="239" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">命令入口</text>
+<text x="56" y="278" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">run.ps1    →    run.py</text>
+</g>
+<g><rect x="40" y="360" width="240" height="144" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(232 376)" aria-hidden="true"><path d="M6 2H21L28 9V30H6Z M21 2V9H28 M10 14H23M10 19H23M10 24H18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="387" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">JOB   /   02</text>
+<text x="56" y="415" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">作业材料</text>
+<text x="56" y="458" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">标注文本、题图和答案</text>
+<text x="56" y="482" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">图源记录  /  作答任务</text>
+</g>
+<g><rect x="352" y="260" width="236" height="248" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(540 276)" aria-hidden="true"><path d="M5 10H28M5 22H28 M12 6V14M21 18V26" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="368" y="287" font-size="12" font-weight="700" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">CONTROL   /   03</text>
+<text x="368" y="315" font-size="16" font-weight="700" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">编排制卷任务</text>
+<g transform="translate(368 332)" aria-hidden="true"><path d="M2 2H52V70H2Z M10 12H44M10 21H24M10 30H24M10 39H24M30 20H44V41H30Z M10 50H44M10 59H44 M70 2H120V70H70Z M78 12H112 M78 19H92V40H78Z M98 19H112V40H98Z M78 50H92M98 50H112M78 59H92M98 59H112" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="368" y="438" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">读取输入并组织四关检查</text>
+<text x="368" y="462" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">收集各阶段的复核提示</text>
+<text x="368" y="486" font-size="12" font-weight="400" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">build_editions.py</text>
+</g>
+<g><rect x="664" y="180" width="244" height="108" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(860 196)" aria-hidden="true"><path d="M3 11V4H11 M21 4H29V11 M29 21V28H21 M3 21V28H11 M1 16H31 M10 10H22 M10 22H18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="680" y="207" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">01   /   intake</text>
+<text x="680" y="235" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对输入清单</text>
+<text x="680" y="266" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">compare_inventory  ·  OCR</text>
+</g>
+<g><rect x="664" y="328" width="244" height="112" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(860 344)" aria-hidden="true"><path d="M3 3H13V13H3Z M19 3H29V13H19Z M3 19H13V29H3Z M19 19H29V29H19Z" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="680" y="355" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">02–03   /   layout</text>
+<text x="680" y="383" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">生成文档并实测分页</text>
+<text x="680" y="418" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">gen_docx  ·  paginate  × 3</text>
+</g>
+<g><rect x="664" y="480" width="244" height="108" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(860 496)" aria-hidden="true"><path d="M26 13V28H4V6H20 M10 15L16 21L30 4" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="680" y="507" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">04   /   checks</text>
+<text x="680" y="535" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">验收正文、公式与题图</text>
+<text x="680" y="566" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">validate_edition  × 2</text>
+</g>
+<g><rect x="988" y="248" width="252" height="132" fill="#e4edf9" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(1192 264)" aria-hidden="true"><path d="M3 8C3 1 29 1 29 8V24C29 31 3 31 3 24Z M3 8C3 15 29 15 29 8 M3 16C3 23 29 23 29 16" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="1004" y="275" font-size="12" font-weight="700" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">REPORT   /   JSON</text>
+<text x="1004" y="303" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">汇总四关结果</text>
+<text x="1004" y="334" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">四关状态、文件哈希、提示</text>
+<text x="1004" y="358" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">verify_report.json</text>
+</g>
+<g><rect x="988" y="456" width="252" height="132" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(1192 472)" aria-hidden="true"><path d="M4 9H24V29H4Z M9 4H29V24 M9 19L13 23L20 15" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="1004" y="483" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">DELIVERY   /   DOCX</text>
+<text x="1004" y="511" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对哈希后复制双版</text>
+<text x="1004" y="542" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">按同一批次交付</text>
+<text x="1004" y="566" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">deliver_docx.py</text>
+</g>
+</svg></div></section><!-- A3 路径依据（节点 ID 与 draw.io 对应）
+std → rule   scripts/shared/paper_rules.py:5
+bld → rule   Builder/assembly/editions.py:78–82, assembly/engine/shared/paper_rules.py:5
+rule → teach   scripts/build_editions.py:191–192, SKILL.md:47
+rule → stud   scripts/build_editions.py:191–197, SKILL.md:47
+stud → card   scripts/build_editions.py:194–197, SKILL.md:49
+-->
+<section id="A3" aria-label="排版规则"><div class="diagram-container"><svg viewBox="0 0 1280 720" role="img" aria-labelledby="A3-title A3-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="A3-title">同一套版式，两条制卷路径</title><desc id="A3-desc">标准化从原卷取题，组卷从题库取题。两边分别读取本项目内的排版参数。</desc>
+<defs><marker id="A3-arr" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#3d4f72"/></marker></defs>
+<g transform="translate(0 0)" aria-hidden="true"><path d="M40 152v464M64 152v464M88 152v464M112 152v464M136 152v464M160 152v464M184 152v464M208 152v464M232 152v464M256 152v464M280 152v464M304 152v464M328 152v464M352 152v464M376 152v464M400 152v464M424 152v464M448 152v464M472 152v464M496 152v464M520 152v464M544 152v464M568 152v464M592 152v464M616 152v464M640 152v464M664 152v464M688 152v464M712 152v464M736 152v464M760 152v464M784 152v464M808 152v464M832 152v464M856 152v464M880 152v464M904 152v464M928 152v464M952 152v464M976 152v464M1000 152v464M1024 152v464M1048 152v464M1072 152v464M1096 152v464M1120 152v464M1144 152v464M1168 152v464M1192 152v464M1216 152v464M1240 152v464M40 160h1200M40 184h1200M40 208h1200M40 232h1200M40 256h1200M40 280h1200M40 304h1200M40 328h1200M40 352h1200M40 376h1200M40 400h1200M40 424h1200M40 448h1200M40 472h1200M40 496h1200M40 520h1200M40 544h1200M40 568h1200M40 592h1200M40 616h1200" stroke="#b7c3d4" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity=".28"/><path d="M40 152H1240 M40 616H1240 M40 48H1240" stroke="#b7c3d4" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" /><path d="M34 152h12M40 146v12M34 616h12M40 610v12M1234 152h12M1240 146v12M1234 616h12M1240 610v12" stroke="#4a6285" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="40" y="32" font-size="12" font-weight="700" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">PHYSICS EXAM WORKSHOP     /     STANDARDIZER</text>
+<text x="1240" y="32" font-size="12" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷标准化     /     排版规则</text>
+<text x="40" y="108" font-size="40" font-weight="700" fill="#1a2744" font-family="Noto Serif SC, SimSun, serif" text-anchor="start">同一套版式，两条制卷路径</text>
+<text x="40" y="136" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">标准化从原卷取题，组卷从题库取题。两边分别读取本项目内的排版参数。</text>
+<text x="1240" y="108" font-size="40" font-weight="400" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">A  /  03</text>
+<text x="1240" y="136" font-size="12" font-weight="400" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="end">SHEET   03   OF   03</text>
+<text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
+<text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">两边都有自己的排版文件。改版时应分别核对参数、生成器和验收结果，避免两套输出产生差异。</text>
+<text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<path d="M304 288 H332 Q340 288 340 296 V320 Q340 328 348 328 H376" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
+<path d="M304 496 H332 Q340 496 340 488 V464 Q340 456 348 456 H376" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
+<path d="M620 328 H648 Q656 328 656 320 V296 Q656 288 664 288 H692" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
+<path d="M620 456 H648 Q656 456 656 464 V488 Q656 496 664 496 H692" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
+<path d="M940 496 H1012" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
+<g><rect x="40" y="208" width="264" height="160" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(256 224)" aria-hidden="true"><path d="M6 2H21L28 9V30H6Z M21 2V9H28 M10 14H23M10 19H23M10 24H18" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="235" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">WORKSHOP   /   原卷</text>
+<text x="56" y="263" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">试卷标准化</text>
+<text x="56" y="298" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">识别原卷并核对题图</text>
+<text x="56" y="322" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">整理标注和逐题答案</text>
+<text x="56" y="346" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">scripts/build_editions.py</text>
+</g>
+<g><rect x="40" y="416" width="264" height="160" fill="#ffffff" stroke="#3d4f72" stroke-width="1.3"/>
+<g transform="translate(256 432)" aria-hidden="true"><path d="M3 8C3 1 29 1 29 8V24C29 31 3 31 3 24Z M3 8C3 15 29 15 29 8 M3 16C3 23 29 23 29 16" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="56" y="443" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">BUILDER   /   题库</text>
+<text x="56" y="471" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">题库组卷</text>
+<text x="56" y="506" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">按组卷清单组织入库素材</text>
+<text x="56" y="530" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">走组卷项目内置引擎</text>
+<text x="56" y="554" font-size="12" font-weight="400" fill="#3d4f72" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">assembly/engine/</text>
+</g>
+<g><rect x="376" y="208" width="244" height="368" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(572 224)" aria-hidden="true"><path d="M3 3H13V13H3Z M19 3H29V13H19Z M3 19H13V29H3Z M19 19H29V29H19Z" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="392" y="235" font-size="12" font-weight="700" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">LAYOUT   /   各自加载</text>
+<text x="392" y="263" font-size="16" font-weight="700" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">双版排版规则</text>
+<g transform="translate(392 280)" aria-hidden="true"><path d="M2 2H52V70H2Z M10 12H44M10 21H24M10 30H24M10 39H24M30 20H44V41H30Z M10 50H44M10 59H44 M70 2H120V70H70Z M78 12H112 M78 19H92V40H78Z M98 19H112V40H98Z M78 50H92M98 50H112M78 59H92M98 59H112" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="392" y="434" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">纸张、字体、单位和公式</text>
+<text x="392" y="458" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">单图左选项、右题图</text>
+<text x="392" y="482" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">多图置于题干与选项之间</text>
+<text x="392" y="506" font-size="16" font-weight="400" fill="#ffffff" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">无图选项排成两行两列</text>
+<text x="392" y="530" font-size="12" font-weight="400" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">layout/排版标准.md</text>
+<text x="392" y="554" font-size="12" font-weight="400" fill="#ffffff" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">layout/paper-layout.json</text>
+</g>
+<g><rect x="692" y="208" width="248" height="160" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(892 224)" aria-hidden="true"><path d="M5 3H20V9M5 3V29H25V19 M10 9H15M10 14H13 M13 24L14 19L26 7L30 11L18 23Z M23 10L27 14" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="708" y="235" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">A   /   教师</text>
+<text x="708" y="263" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">随题讲解</text>
+<text x="708" y="298" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">答案与解析跟随题目</text>
+<text x="708" y="322" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">正确项讲依据，错项讲错因</text>
+<text x="708" y="346" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">解析可自然跨页</text>
+</g>
+<g><rect x="692" y="416" width="248" height="160" fill="#f4f7fb" stroke="#4a6285" stroke-width="1.3"/>
+<g transform="translate(892 432)" aria-hidden="true"><path d="M3 4H28V28H3Z M8 10H11M15 10H23M8 16H11M15 16H23M8 22H11M15 22H23" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="708" y="443" font-size="12" font-weight="700" fill="#4a6285" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">B   /   学生</text>
+<text x="708" y="471" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">独立作答</text>
+<text x="708" y="506" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">题干与选项整题同页</text>
+<text x="708" y="530" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">正文紧排，卷末另起答题卡</text>
+<text x="708" y="554" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">同一题的作答区不拆页</text>
+</g>
+<g><rect x="1012" y="264" width="228" height="288" fill="#e4edf9" stroke="#1b4f9c" stroke-width="1.3"/>
+<g transform="translate(1192 280)" aria-hidden="true"><path d="M4 28L6 20L23 3L29 9L12 26Z M19 7L25 13 M6 20L12 26 M19 28H29" stroke="#1a2744" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="1028" y="291" font-size="12" font-weight="700" fill="#1b4f9c" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="start">B.1   /   答题卡</text>
+<text x="1028" y="319" font-size="16" font-weight="700" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">如何估算留白</text>
+<g transform="translate(1028 336)" aria-hidden="true"><path d="M4 2H54V78H4Z M12 14H46M12 22H40M12 32H46M12 42H24M32 42H46M12 54H24M32 54H46 M76 2H126V78H76Z M84 14H118M84 22H108 M84 32H118M84 44H118M84 56H118M84 68H118" stroke="#3d4f72" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="1028" y="434" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">填空按答案长度留线</text>
+<text x="1028" y="458" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">长结论增加书写行数</text>
+<text x="1028" y="482" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">说理题保留必要说明</text>
+<text x="1028" y="506" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">计算题考虑列式和推导</text>
+<text x="1028" y="530" font-size="16" font-weight="400" fill="#3d4f72" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">人工指定高度优先</text>
+</g>
+</svg></div></section></main></body></html>

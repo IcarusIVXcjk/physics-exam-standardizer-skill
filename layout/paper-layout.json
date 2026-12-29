@@ -1,0 +1,196 @@
+{
+  "id": "physics-exam-paper",
+  "version": "0.8.0",
+  "status": "shared",
+  "scope": "print-docx",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait",
+    "width_mm": 210,
+    "height_mm": 297,
+    "margins_mm": {
+      "top": 18,
+      "bottom": 18,
+      "left": 18,
+      "right": 18
+    }
+  },
+  "type": {
+    "font_zh": "宋体",
+    "title_pt": 16,
+    "title_bold": true,
+    "section_pt": 10.5,
+    "section_bold": true,
+    "body_pt": 10.5,
+    "body_line_multiple": 1.15,
+    "number_bold": true,
+    "number_with_stem": true
+  },
+  "math": {
+    "format": "OMML",
+    "math_fraction": "stacked",
+    "unit_fraction": "slash",
+    "exponents": "superscript",
+    "unit_symbols": [
+      "m",
+      "s",
+      "kg",
+      "g",
+      "mg",
+      "t",
+      "A",
+      "K",
+      "mol",
+      "cd",
+      "Hz",
+      "N",
+      "Pa",
+      "J",
+      "W",
+      "V",
+      "F",
+      "Ω",
+      "S",
+      "Wb",
+      "T",
+      "H",
+      "lm",
+      "lx",
+      "min",
+      "h",
+      "km",
+      "cm",
+      "mm",
+      "μm",
+      "nm"
+    ]
+  },
+  "choice": {
+    "no_figure": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "single_figure": "options-left-figure-right",
+    "figure_count_basis": "shared-panels",
+    "multiple_figures": "figures-above-options",
+    "multiple_figures_option_container": "borderless-2x2",
+    "image_options": "single-row-1x4",
+    "image_options_container": "borderless-1x4",
+    "image_options_max_height_mm": 36,
+    "keep_together": {"clean": true, "student": true, "teacher": false},
+    "no_figure_container": "borderless-2x2",
+    "single_figure_container": "borderless-1x2",
+    "option_column_mm": 82
+  },
+  "figures": {
+    "keep_aspect_ratio": true,
+    "row_min_count": 2,
+    "row_max_height_mm": 45,
+    "standalone_max_width_mm": 110,
+    "standalone_max_height_mm": 60,
+    "side_layout": {
+      "cell_allowance_mm": 6,
+      "min_column_mm": 57,
+      "max_column_mm": 89,
+      "choice_height_mm": 45,
+      "min_fit_ratio": 0.85,
+      "big_max_column_mm": 104,
+      "choice_width_mm": 66
+    },
+    "question_with_shared_figure": {
+      "stem": "full-width",
+      "left": "subquestions-then-teacher-answer",
+      "right": "inline-proportional",
+      "container": "borderless-1x2",
+      "allow_row_break": {"clean": false, "student": false, "teacher": true},
+      "fallback": "original-position"
+    },
+    "native_display_dpi": 96
+  },
+  "pagination": {
+    "keep_question_together": {"clean": true, "student": true, "teacher": false},
+    "break_between_subquestions": {"clean": false, "student": false, "teacher": true},
+    "preserve_inline_blanks": true,
+    "force_new_page_on_first_big_question": false,
+    "oversize": "review",
+    "teacher_answer_may_start_next_page": true,
+    "teacher_answer_may_split": true
+  },
+  "answer_space": {
+    "mode": "answer-sheet",
+    "extra_body_space_mm": 0
+  },
+  "review": {
+    "confirmed": [
+      "page",
+      "type",
+      "math",
+      "compact-body",
+      "whole-question-student-and-clean-only",
+      "deliverables",
+      "answer-sheet-coverage",
+      "borderless-grids-and-adaptive-right-figure"
+    ],
+    "pending": [
+      "answer-sheet-working-area",
+      "answer-sheet-subquestion-labels"
+    ],
+    "reference_renderer": "WPS"
+  },
+  "deliverables": {
+    "teacher": {
+      "filename": "{title}（教师版）.docx",
+      "answers": "after-each-complete-question",
+      "label": "【参考答案】",
+      "include_existing_explanations": true,
+      "choice_explanations": "all-options",
+      "answer_sheet": false
+    },
+    "student": {
+      "filename": "{title}（学生版）.docx",
+      "answers": "none",
+      "answer_sheet": true
+    }
+  },
+  "answer_sheet": {
+    "placement": "append-on-new-page",
+    "title": "{title}答题卡",
+    "name_field": true,
+    "response": "handwritten",
+    "choice": "letter-cells",
+    "include_reason_when_requested": true,
+    "preserve_blank_order_and_units": true,
+    "repeat_required_blank_diagrams_and_tables": true,
+    "working_space": "by-reference-answer",
+    "handwriting": {
+      "character_mm": 5.5,
+      "reserve_factor": 1.2,
+      "line_mm": 9,
+      "blank_step_em": 8,
+      "blank_row_em": 32,
+      "blank_indent_mm": 30,
+      "work_min_mm": 32
+    },
+    "print_all_subquestion_numbers": null,
+    "trial_defaults": {
+      "subquestion_mm": 32,
+      "whole_question_mm": 72,
+      "reason_mm": 24,
+      "unspecified_mm": 45,
+      "show_subquestion_labels": true
+    },
+    "choice_grid": {
+      "max_per_row": 9,
+      "header_mm": 9,
+      "answer_mm": 12
+    },
+    "blank_line_multiple": 1.65,
+    "blank_diagram_width_mm": 110
+  }
+}
