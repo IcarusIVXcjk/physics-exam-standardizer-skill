@@ -1,0 +1,17 @@
+name: 功能建议
+description: 描述教学或排版场景，使用自拟内容举例。
+title: "[建议] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 现在遇到了什么困难？
+      description: 请勿上传学生材料、试卷原图或私有日志。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 希望如何改进，怎样验证？
+    validations:
+      required: true

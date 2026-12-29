@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Public review of six physics exam editions. Includes original explanatory diagrams and measured layout differences.">
+<title>Physics Exam Standardizer · Blind test 01</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#122d3c;--copy:#304b59;--rule:#c6d5db;--paper:#f6f9f8;--teal:#006d67;--warm:#a94118;--wash:#e1efeb;--mono:Consolas,monospace;--serif:Georgia,serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.54 "Segoe UI",Arial,sans-serif}
+header,main,footer{width:min(1120px,91%);margin:auto}
+header,footer,nav,.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+header,footer{padding:22px 0;font-size:.88rem}header{border-bottom:2px solid}
+a{color:var(--teal);text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--warm);outline-offset:4px}
+nav{gap:22px}nav a{text-decoration:none}
+b,strong{color:var(--ink)}
+p,h1,h2,h3,figure{margin:0}
+p{max-width:72ch;color:var(--copy)}
+h1,h2,h3{font:normal clamp(2.05rem,4vw,3.2rem)/1.06 var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(3rem,5.5vw,4.45rem);margin:18px 0 22px}
+h2{margin:10px 0 20px}
+h3{font-size:1.55rem;line-height:1.15}
+section{padding:38px 0 50px;border-bottom:1px solid var(--ink)}
+label,small,.muted,figcaption,footer{font-size:.91rem;color:var(--copy)}
+sup,sub{line-height:0}
+.k,.id{font:bold .79rem/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+.id{color:var(--warm)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.hero{padding:54px 0 52px}
+.hero p{font-size:1.18rem}
+.hero .muted{font-size:.9rem;margin-top:18px}
+figure{padding:20px 23px;background:white;border-top:3px solid var(--teal);break-inside:avoid}
+svg{width:100%;display:block;height:auto;margin:10px auto}
+figcaption{border-top:1px solid var(--rule);padding-top:12px}
+table{border-collapse:collapse;width:100%;margin:20px 0 14px;font-variant-numeric:tabular-nums;table-layout:fixed}
+th,td{padding:10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+thead th{border-bottom:1px solid var(--ink)}
+th:first-child{width:33%}
+tbody th{font-weight:400;color:var(--copy)}
+.bold{background:var(--wash);font-weight:700}
+.unit{padding:18px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.unit b{font-size:1.07rem;display:block;margin:0 0 6px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:26px 0}
+.duo figure{display:flex;flex-direction:column}
+.duo figcaption{flex:1}
+.duo h3{margin:6px 0}
+.textrow{display:grid;grid-template-columns:100px 1fr;gap:15px;padding:14px 0;border-top:1px solid var(--rule);break-inside:avoid}
+.textrow p{max-width:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.cols p+p{margin-top:16px}
+.skip{position:absolute;top:-90px;background:white;padding:10px}.skip:focus{top:0}
+@media(max-width:745px){body{font-size:16px}.split,.cols,.unit,.duo{grid-template-columns:1fr;gap:23px}.hero{padding:30px 0}header{padding:17px 0}nav{width:100%;gap:9px}figure{padding:16px}th,td{padding:8px 4px;font-size:.81rem;overflow-wrap:anywhere}th:first-child{width:31%}.textrow{grid-template-columns:1fr;gap:6px}footer{font-size:.8rem}}
+@media print{@page{size:A4;margin:13mm}body{font-size:10pt;background:white}header,footer,main{width:100%}header,footer{padding:8px 0}nav,footer a,.skip{display:none}h1{font-size:28pt}h2{font-size:21pt}h3{font-size:14pt}.hero p{font-size:11pt}.hero,section{padding:13px 0}figcaption,small,.muted,.hero .muted{font-size:9pt}th,td{padding:4px;font-size:9pt}.split,.cols,.duo{grid-template-columns:1fr 1fr;gap:14px}.unit{grid-template-columns:repeat(3,1fr);gap:14px}.unit b{font-size:10pt}.duo{margin:12px 0}.duo svg{max-height:114px}.duo figure,figure{padding:7px}.textrow{grid-template-columns:70px 1fr;padding:7px 0}.hero svg{height:135px}#review,#method{break-before:page}.cols p+p{margin-top:9px}h2,table,.unit,.textrow{break-inside:avoid}}
+@media print{header{padding:2px 0}.hero,section{padding:10px 0}.hero h1{margin:6px 0 10px}h2{margin:7px 0 10px}table{margin:10px 0}th,td{padding:3px}figure{padding:4px}.unit{padding:8px 0;font-size:9pt}.hero svg{height:116px}.unit b{margin-bottom:2px}.hero p{font-size:10pt}.hero .muted{margin-top:7px}.hero svg{margin:5px auto}.hero figcaption{padding-top:5px}}</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to results</a>
+<header><b>Physics Exam Standardizer</b><nav aria-label="Report sections"><a href="#results">Measurements</a><a href="#review">Figures</a><a href="#method">Method</a></nav></header>
+<main id="main">
+<section class="hero split"><div>
+<div class="k">Blind test 01 &nbsp; / &nbsp; Public review</div>
+<h1>One answer.<br>Two readings.</h1>
+<p>Three models turned the same 37-question scan into six Word documents. Their choices and numerical results agreed. A graph in Q36 revealed a reasoning error that the answer key alone would have missed.</p>
+<p class="muted">AI-assisted analysis · One run per model · All diagrams are new explanatory illustrations.</p></div>
+<figure><div class="bar"><span class="id">Q36 (4)</span><span class="k">Force intercepts</span></div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two separated force thresholds in the graphs, compared with the single threshold assumed by one explanation." viewBox="0 0 440 216" font-family="Arial,sans-serif" font-size="15" fill="#122d3c">
+<defs><marker id="mintercepts" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006d67"/></marker></defs>
+<g font-size="15" font-weight="bold"><text x="14" y="24">All three graphs</text><text x="14" y="131">Kimi’s explanation</text></g>
+<path d="M15 64H422 M15 171H422" stroke="#b6c8ce" stroke-width="2"/>
+<path d="M132 54v20M295 54v20" stroke="#006d67" stroke-width="4"/>
+<circle cx="132" cy="64" r="7" fill="#006d67"/><circle cx="295" cy="64" r="7" fill="#006d67"/>
+<g text-anchor="middle" fill="#006d67"><text x="132" y="96">Steeper</text><text x="295" y="96">Shallower</text></g>
+<path d="M213 160l11 11-11 11-11-11Z" fill="#a94118"/><text x="213" y="202" text-anchor="middle" fill="#a94118">Assumed equal</text>
+<path d="M12 110H427" stroke="#d4e1e5" stroke-dasharray="4 5"/>
+</svg>
+<figcaption>The steeper line crosses the force axis first. Astra and Neon retained the inequality. Kimi treated the two crossings as equal in its explanation. Schematic positions only.</figcaption></figure></section>
+<section id="results"><div class="k">01 &nbsp; / &nbsp; Measurements</div>
+<h2>What each pair contained</h2>
+<p>Each teacher edition included 37 answers and 40 option explanations across ten questions. Each student edition contained a separate response section with six blank drawing areas.</p>
+<table aria-label="Model settings, WPS page counts and document structure"><thead><tr><th scope="col">Measure</th><th scope="col">6.3 Astra</th><th scope="col">Gemini Neon</th><th scope="col">Kimi K3.1 Pro</th></tr></thead>
+<tbody><tr><th scope="row">Reasoning effort</th><td>High</td><td>High</td><td>High</td></tr><tr><th scope="row">Teacher pages</th><td>11</td><td>13</td><td>13</td></tr><tr><th scope="row">Student question pages</th><td>6</td><td>8</td><td>9</td></tr><tr><th scope="row">Response sheet pages</th><td>5</td><td>5</td><td>6</td></tr><tr><th scope="row">Student total</th><td>11</td><td>13</td><td>15</td></tr><tr class="bold"><th scope="row">Both editions combined</th><td>22</td><td>26</td><td>28</td></tr><tr><th scope="row">Figures per edition</th><td>22</td><td>31</td><td>30</td></tr><tr><th scope="row">Math objects · teacher</th><td>274</td><td>296</td><td>213</td></tr><tr><th scope="row">Math objects · student</th><td>170</td><td>142</td><td>130</td></tr><tr><th scope="row">Q33 grid width on sheet</th><td>57 mm</td><td>64 mm</td><td>62 mm</td></tr><tr><th scope="row">Q36 formula blank¹</th><td>32</td><td>32</td><td>96</td></tr></tbody></table>
+<p class="muted">¹ Full-width space characters in the longest Q36 formula blank. Figures count placements, including repeats. Splitting panels and equations affects the counts.</p>
+<div class="unit"><p><b>6.3 Astra</b>The most compact pair. The trade-off is less space for the two Q37 figures.</p><p><b>Gemini Neon</b>The largest Q33 response grid and the most clearly separated uphill arrows in Q20.</p><p><b>Kimi K3.1 Pro</b>The longest response section. Several diagrams require a check against the original before printing.</p></div>
+</section>
+<section id="review"><div class="k">02 &nbsp; / &nbsp; Figure review</div>
+<h2>What a final answer can hide</h2>
+<p>These diagrams explain reported differences using new symbols and simplified layouts. They omit the original artwork, handwriting and model screenshots. Directions are qualitative.</p>
+<div class="duo"><figure><span class="id">Q20 · Illustration</span><h3>Can both arrows be read?</h3><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two arrows share a shaft on the left and have separate shafts on the right." viewBox="0 0 440 136" font-family="Arial,sans-serif" font-size="15" fill="#122d3c">
+<defs><marker id="mQ20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006d67"/></marker></defs>
+<path d="M220 5V130" stroke="#c6d5db"/><path d="M23 55H185" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ20)"/><path d="M23 55H106" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ20)"/><path d="M245 40H401" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ20)"/><path d="M245 72H330" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ20)"/><g text-anchor="middle"><text x="105" y="114">Shared path</text><text x="325" y="114">Separate paths</text></g>
+</svg><figcaption>Astra put two forces on one line. Neon separated the arrows, making the heads easier to distinguish. Kimi placed the force set away from the object.</figcaption></figure><figure><span class="id">Q21 · Illustration</span><h3>Did a direction change?</h3><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same starting point has one horizontal vector and a second vector with a downward tilt." viewBox="0 0 440 136" font-family="Arial,sans-serif" font-size="15" fill="#122d3c">
+<defs><marker id="mQ21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006d67"/></marker></defs>
+<path d="M40 45H393" stroke="#8ea5b1" stroke-dasharray="4 5"/><path d="M40 45H295" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ21)"/><path d="M40 45L287 96" stroke="#a94118" stroke-width="3"/><path d="M282 87L301 99L279 103Z" fill="#a94118"/><circle cx="40" cy="45" r="5"/><text x="310" y="29">Level</text><text x="309" y="114" fill="#a94118">Tilted</text>
+</svg><figcaption>Astra and Neon kept the second vector horizontal. Kimi introduced a downward component in the student figure and carried it into the solution.</figcaption></figure><figure><span class="id">Q27 · Illustration</span><h3>Is a force missing?</h3><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A checklist tracks the normal force and construction lines in two different sets of outputs." viewBox="0 0 440 136" font-family="Arial,sans-serif" font-size="15" fill="#122d3c">
+<defs><marker id="mQ27" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006d67"/></marker></defs>
+<g text-anchor="middle" font-size="14"><text x="244" y="23">Astra / Neon</text><text x="374" y="23">Kimi</text></g><path d="M8 37h420M8 82h420" stroke="#c6d5db"/><text x="8" y="66">Normal force</text><text x="8" y="112">Guide lines</text><path d="M225 60l12 10 21-23M225 107l12 10 21-23" fill="none" stroke="#006d67" stroke-width="4"/><g text-anchor="middle" fill="#a94118"><text x="374" y="66">Missing</text><text x="374" y="112">Missing</text></g>
+</svg><figcaption>Kimi omitted the normal force and the construction lines. The slope also crossed the block. Both omissions matter when a student has to interpret the supplied figure.</figcaption></figure><figure><span class="id">Q29 · Illustration</span><h3>Which way is the push?</h3><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An arrow points left for two entries and right for one entry." viewBox="0 0 440 136" font-family="Arial,sans-serif" font-size="15" fill="#122d3c">
+<defs><marker id="mQ29" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006d67"/></marker></defs>
+<path d="M220 10V125" stroke="#c6d5db" stroke-dasharray="4 5"/><path d="M190 48H28" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ29)"/><path d="M248 48H410" stroke="#006d67" stroke-width="3" fill="none" marker-end="url(#mQ29)"/><g text-anchor="middle"><text x="110" y="103">Astra / Neon</text><text x="330" y="103">Kimi</text></g>
+</svg><figcaption>Kimi mirrored the applied force and added a weight arrow. The trend in force magnitude survived the reflection. A check of the final result alone would miss the change.</figcaption></figure></div>
+<div class="textrow"><b>Q36 (4)</b><p>For a = F/m − μg, the horizontal intercept is F₀ = μmg. The left crossing implies a smaller product μm. Equality and a strict “less than” both reject a “greater than” claim. That explains why the letter matched despite a faulty premise.</p></div>
+</section>
+<section id="method"><div class="k">03 &nbsp; / &nbsp; Additional observations</div><h2>From scan to printed sheet</h2>
+<div class="textrow"><b>Q18–19</b><p>Kimi left a gap in a cord and lost part of a step. Some force arrows start off the object. Check the blank sheet independently of the worked answer.</p></div><div class="textrow"><b>Q22</b><p>Astra kept the force components distinct. In Neon the pull appears twice, which could suggest an extra force. Kimi moved the starting point inside the object and left one component without a clear arrowhead.</p></div><div class="textrow"><b>Q24–26</b><p>Framing and contrast varied in the three submissions. The review recorded no change of physical meaning in these items.</p></div><div class="textrow"><b>Q28, Q31</b><p>In Q28 the directions agree, but Kimi dropped panel labels. In Q31 the block proportions differ and the sloping interface remains visible.</p></div><div class="textrow"><b>Q33</b><p>The grid was lighter in Kimi. All three constructions led to the same magnitude. The grid widths in the table are the sizes on the response sheets.</p></div><div class="textrow"><b>Q35</b><p>Kimi substituted a number for the angle symbol and added a velocity arrow. The final values still agree.</p></div><div class="textrow"><b>Q36</b><p>All three used reciprocal mass on the corrected axis. Kimi clipped or lost panel labels and assumed equal pulls while inferring different hanging weights. Neon’s description of the slope needs qualification for a nonzero intercept.</p></div><div class="textrow"><b>Q37</b><p>Astra placed two panels in one 72 mm image. Neon split them into 58 mm and 59.3 mm images. Kimi used a single 120 mm pair. Check legibility at print size.</p></div>
+</section>
+<section><div class="k">04 &nbsp; / &nbsp; Method and limits</div><h2>What this review establishes</h2>
+<div class="cols"><div><p><b>Input.</b> One four-page, 100-point scan had handwritten work, inconsistent orientation and page order. A reviewer used the organizer’s clarification for Q36, mapping parts 3 and 4 to panels c and d. Identical follow-up prompts across runs were not verified.</p>
+<p><b>Review.</b> A participant reviewed the three submissions after delivery. The organizer supplied model names and effort settings. There was no independent answer key, repeated trial or controlled timing comparison.</p></div>
+<div><p><b>Checks.</b> WPS pagination showed no split student questions or response areas. Checks of the student editions found no matching worked-image files or teacher answer headings. These checks cannot rule out every visual or conceptual error.</p>
+<p><b>Publication.</b> This public summary excludes the scan, generated editions and original visual evidence. Readers can assess the reported reasoning but cannot reproduce this particular run from this report. The separate three-question demo exercises the document pipeline.</p></div></div></section>
+</main><footer><span>Blind test 01 · AI-assisted text and original illustrative graphics</span><a href="#top">Back to top ↑</a></footer>
+</body></html>

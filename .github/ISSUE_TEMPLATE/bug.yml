@@ -1,0 +1,35 @@
+name: 制卷问题
+description: 用自拟的最小示例描述错误，不要上传真实试卷、学生信息或原始日志。
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容对所有人可见。请删去用户名、路径、学校、姓名、笔迹和凭据，用自拟的数字和一两行标注说明问题。
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      description: Windows、PowerShell、Python 和 WPS 版本，以及项目提交号
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现
+      description: 从仓库内三题示例出发，列出修改和运行步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果
+      description: 标明失败环节，仅摘录必要且已脱敏的错误信息。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开前检查
+      options:
+        - label: 以上不含真实试卷、学生数据、私有路径或访问凭据。
+          required: true

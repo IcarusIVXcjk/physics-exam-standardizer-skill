@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 262" width="1180" height="262" role="img" aria-labelledby="title description">
+<title id="title">Physics Exam Standardizer</title><desc id="description">An annotated master branches into a teacher edition with solutions and a student edition with response fields.</desc>
+<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="26" height="26"><path d="M0 26V0H26" stroke="#28505b" stroke-width="1" fill="none"/></pattern></defs>
+<path fill="#102e3a" d="M0 0H1180V262H0Z"/><path fill="url(#grid)" d="M626 0H1180V262H626Z"/>
+<g transform="translate(51 37)" fill="none" stroke="#7ce4ca" stroke-width="3"><path d="M0 33H37M7 40V0M7 33 31 9M20 9H31V20"/><circle cx="7" cy="33" r="4" fill="#7ce4ca"/></g>
+<g font-family="Arial,sans-serif"><text fill="#92efd6" x="110" y="65" font-size="17" font-weight="600" letter-spacing="4">AGENT SKILL</text>
+<g font-family="Georgia,serif" font-size="57" fill="#fff"><text x="49" y="135">Physics Exam</text><text x="49" y="199">Standardizer</text></g>
+<g stroke="#8ee6cd" fill="none" stroke-width="2"><path d="M743 132H800V66H875M800 132V199H875M864 58l11 8-11 8M864 191l11 8-11 8"/><circle cx="800" cy="132" r="4" fill="#8ee6cd"/></g>
+<g transform="translate(584 52)"><rect width="140" height="160" rx="4" fill="#f8faf8"/><path fill="#006d67" d="M17 18h62v7H17Z"/><path stroke="#8aacae" stroke-width="4" d="M17 44h105"/><path stroke="#8aacae" stroke-width="4" d="M17 57h85"/><path stroke="#8aacae" stroke-width="4" d="M17 70h100"/>
+<path d="M22 130H119M31 139V85M31 123 95 96" stroke="#163842" fill="none" stroke-width="2.5"/><path d="M76 93l22 2-14 15" stroke="#da592a" fill="none" stroke-width="3"/></g>
+<g transform="translate(895 14)"><rect width="234" height="105" rx="4" fill="#fafbf9"/><text x="15" y="23" font-size="13" fill="#165564" font-weight="700" letter-spacing="2">TEACHER</text><path stroke="#8aacae" stroke-width="4" d="M16 40h195"/><path stroke="#8aacae" stroke-width="4" d="M16 53h160"/><text x="16" y="86" font-family="Georgia,serif" font-style="italic" fill="#00695e" font-size="23">W = Pt</text><path d="M180 76l9 9 20-23" stroke="#008575" fill="none" stroke-width="4"/></g>
+<g transform="translate(895 143)"><rect width="234" height="105" rx="4" fill="#fafbf9"/><text x="15" y="23" font-size="13" fill="#165564" font-weight="700" letter-spacing="2">STUDENT</text>
+<path d="M16 36H218V89H16ZM16 55H218M68 36V89M120 36V89M172 36V89" stroke="#6e8d96" fill="none"/><g font-size="12" fill="#1b3e4a"><text x="38" y="50">1</text><text x="90" y="50">2</text><text x="142" y="50">3</text><text x="192" y="50">4</text></g></g></g></svg>
