@@ -1,5 +1,6 @@
 ---
 name: physics-exam-standardizer
+license: AGPL-3.0-only
 description: 把初高中学校物理考试卷的照片、扫描件、PDF 或 DOCX 整理成可在 Word 和 WPS 编辑、打印和存档的教师版和学生版 DOCX，含随题参考答案和学生手写答题卡。适用于学校原卷转 Word、试卷标准化、卷面批注前的题面整理。用户已提供合格 DOCX 且只要发布图时直接使用卷面批注技能。
 ---
 
@@ -74,3 +75,9 @@ AI 负责识别、解题和整理。能用程序稳定判断的交给程序。�
 - `FAIL`、缺检、豁免或带图跳过 OCR 的 `TEST` 不得正式交付。修正后在新批次复验。旧报告缺四关记录时须重新制卷，不影响已存档文件。
 - 独立复查内部题面时可用 `plan_pagination 试卷.docx --adjust` 和 `verify_all 试卷.docx --annotation 标注.txt --figures 题图 --pdf 试卷.pdf --report body_report.json`。必须有同名页码记录。可加 `--baseline` 比对旧版。仅裁图风险可凭证据用 `--waivers` 豁免，退出码 2 表示 WAIVED。单份复查报告不能交付双版。
 - 合成回归用 `./scripts/run.ps1 test`。设置 `EXAM_TEST_WPS=1` 可实测双版分页与复制。
+
+## 代码许可
+
+本项目的原创代码、Skill 指令和排版规则采用 [GNU Affero General Public License 第 3 版](LICENSE)（仅第 3 版，SPDX 标识为 `AGPL-3.0-only`）。
+
+第三方依赖遵循各自的许可证。本项目的代码许可不授予对试卷原件、题图、示例文档或测试报告的使用或再分发权。
