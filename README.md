@@ -2,6 +2,8 @@
 
 # 物理试卷标准化
 
+[![公开仓库检查](https://github.com/IcarusIVXcjk/physics-exam-standardizer-skill/actions/workflows/public-checks.yml/badge.svg?branch=main)](https://github.com/IcarusIVXcjk/physics-exam-standardizer-skill/actions/workflows/public-checks.yml)　[AGPL-3.0-only](LICENSE)　·　[下载项目 ZIP](https://github.com/IcarusIVXcjk/physics-exam-standardizer-skill/archive/refs/heads/main.zip)
+
 把有手写痕迹、公式和实验图的初高中物理试卷，整理成两份可编辑的 Word 文档。教师版随题附答案和解析，学生版在卷末附空白答题卡。两版共用同一份题面，改一次题干就能重新生成两份成品。
 
 **Windows · WPS 文字 · PowerShell 7 · Python 3.12**　｜　[安装与自检](环境.md) · [跑三题示例](examples/first-run/README.md) · [盲测结果](docs/benchmark/README.md) · [使用边界](docs/privacy.md)
@@ -23,11 +25,21 @@
 
 ## 第一次使用
 
+下载 ZIP 后，将包含 `SKILL.md` 的文件夹改名为 `physics-exam-standardizer`。也可以直接按[安装说明](环境.md)克隆到同名目录。
+
 1. 按[安装说明](环境.md)准备 Windows 环境，运行 `./scripts/run.ps1 doctor`。完整分页检查需要本机 WPS 文字的 COM 接口。只安装 Word 无法完成这一步。
 2. 用[三题示例](examples/first-run/README.md)验证公式、分页、答案隔离和双版交付。这一步已有标注，无需把真实试卷发给模型。
 3. 将本目录作为 `physics-exam-standardizer` 接入支持本地文件和命令执行的 Agent，或让它先读取 [SKILL.md](SKILL.md)。把原卷副本放在仓库外，再发出任务。
 
 > 使用 physics-exam-standardizer 处理我指定的物理试卷副本。先核对页序、题号和所有题图。无法辨认的条件请按题号列出，等我确认。生成教师版和带空白答题卡的学生版 DOCX，交付前告诉我哪些地方需要人工复核。
+
+安装好依赖后，保存并关闭 WPS 文档。在仓库根目录的 PowerShell 7 里运行一条命令，就能用三题示例生成校样。
+
+~~~powershell
+./examples/first-run/try.ps1
+~~~
+
+终端会显示教师版和学生版 PDF 的路径。打开两份文件，可以检查同一道题的解析、分式和留白。此示例只用随附的题面和答案，输出到独立临时目录。
 
 Agent 负责识别内容、解题、标注和复核。脚本接收标注、题图及答案清单，负责生成和检查文档。直接把 PDF 作为 `build_editions` 的第一个参数会失败。
 
@@ -60,7 +72,7 @@ Agent 负责识别内容、解题、标注和复核。脚本接收标注、题�
 
 - [启动与排错](环境.md) · [Skill 工作流程](SKILL.md) · [排版参数](layout/README.md) · [交互架构图](架构图.html)（下载后离线打开）
 - [报告问题](https://github.com/IcarusIVXcjk/physics-exam-standardizer-skill/issues/new/choose)时，请用自拟题目复现。不要附真实学生作业、未公开试卷、完整日志或带身份信息的截图。
-- 公开仓库的自动检查覆盖文档、演示数据和发布范围。真实的 WPS 分页由本地示例验证。
+- 公开仓库的自动检查覆盖 Skill 元数据、命令入口、文档链接、演示数据和发布范围。真实的 WPS 分页由本地示例验证。
 
 ## 许可与隐私
 

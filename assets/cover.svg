@@ -2,7 +2,11 @@
 <title id="title">Physics Exam Standardizer</title><desc id="description">An annotated master branches into a teacher edition with solutions and a student edition with response fields.</desc>
 <defs><pattern id="grid" patternUnits="userSpaceOnUse" width="26" height="26"><path d="M0 26V0H26" stroke="#28505b" stroke-width="1" fill="none"/></pattern></defs>
 <path fill="#102e3a" d="M0 0H1180V262H0Z"/><path fill="url(#grid)" d="M626 0H1180V262H626Z"/>
-<g transform="translate(51 37)" fill="none" stroke="#7ce4ca" stroke-width="3"><path d="M0 33H37M7 40V0M7 33 31 9M20 9H31V20"/><circle cx="7" cy="33" r="4" fill="#7ce4ca"/></g>
+<g transform="translate(43 24) scale(.65)"><rect width="96" height="96" rx="21" fill="#102e3a"/>
+<path d="M25 16h35l15 15v48H25z" fill="#173e4c" stroke="#edf8f7" stroke-width="4" stroke-linejoin="round"/>
+<path d="M59 17v15h15" fill="none" stroke="#edf8f7" stroke-width="4" stroke-linejoin="round"/>
+<path d="M36 36v30h29M36 66l25-25M48 41h13v13" stroke="#79e6cb" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="36" cy="66" r="5.6" fill="#ffab6b"/></g>
 <g font-family="Arial,sans-serif"><text fill="#92efd6" x="110" y="65" font-size="17" font-weight="600" letter-spacing="4">AGENT SKILL</text>
 <g font-family="Georgia,serif" font-size="57" fill="#fff"><text x="49" y="135">Physics Exam</text><text x="49" y="199">Standardizer</text></g>
 <g stroke="#8ee6cd" fill="none" stroke-width="2"><path d="M743 132H800V66H875M800 132V199H875M864 58l11 8-11 8M864 191l11 8-11 8"/><circle cx="800" cy="132" r="4" fill="#8ee6cd"/></g>

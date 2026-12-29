@@ -1,5 +1,6 @@
 """Read only files in the Git index. Run before publishing, as well as in CI."""
 import ast
+import struct
 from html.parser import HTMLParser
 import json
 from pathlib import PurePosixPath
@@ -53,8 +54,10 @@ class PublicReport(HTMLParser):
 
 
 files = tracked_files()
-previews = {"assets/teacher.png", "assets/student.png", "assets/answer-sheet.png"}
-required = {"SKILL.md", "LICENSE", "README.md", "examples/first-run/paper.txt",
+previews = {"assets/icon.png", "assets/teacher.png", "assets/student.png", "assets/answer-sheet.png"}
+required = {"agents/openai.yaml", "assets/logo.svg", "assets/cover.svg",
+            "examples/first-run/try.ps1", "docs/privacy.md", "THIRD_PARTY_NOTICES.md",
+            "SKILL.md", "LICENSE", "README.md", "examples/first-run/paper.txt",
             "examples/first-run/answers.json", "docs/benchmark/index.html"} | previews
 require(required <= files.keys(), "Missing a public entry point or preview")
 private = {"test-references", "测试参考", "待测试", "input", "output", "private",
@@ -62,7 +65,7 @@ private = {"test-references", "测试参考", "待测试", "input", "output", "p
 texts = {}
 for name, oid in files.items():
     path = PurePosixPath(name)
-    require(not private.intersection(path.parts), "Unstage private working directories")
+    require(not private.intersection(part.casefold() for part in path.parts), "Unstage private working directories")
     require(path.suffix.lower() not in {
         ".pdf", ".doc", ".docx", ".zip", ".7z", ".pptx", ".xlsx", ".log",
         ".jpg", ".jpeg", ".heic", ".webp", ".bmp", ".tiff", ".tif", ".gif"
@@ -71,6 +74,8 @@ for name, oid in files.items():
     if name in previews:
         require(raw.startswith(b"\x89PNG\r\n\x1a\n") and len(raw) < 2_000_000,
                 "Review generated preview")
+        if name == "assets/icon.png":
+            require(struct.unpack(">II", raw[16:24]) == (400, 400), "Check small icon size")
         require(all(tag not in raw for tag in (b"eXIf", b"iTXt", b"tEXt", b"zTXt")),
                 "Review preview metadata")
         continue
@@ -98,8 +103,24 @@ for name, oid in files.items():
             require(target in files or any(p.startswith(target + "/") for p in files),
                     f"Missing link target in {name}: {target}")
 
-require("license: AGPL-3.0-only" in texts["SKILL.md"].split("---", 2)[1],
-        "Check skill license metadata")
+# The repository uses single-line values and one nested metadata block.
+parts = texts["SKILL.md"].split("---", 2)
+require(len(parts) == 3 and not parts[0].strip(), "Missing skill frontmatter")
+fields = dict(re.findall(r"(?m)^([a-z-]+):[ \t]*(.*)$", parts[1]))
+skill = "physics-exam-standardizer"
+require(fields.get("name") == skill, "Skill name must match the installation directory")
+require(0 < len(fields.get("description", "").strip()) <= 1024, "Check skill description")
+require(fields.get("license") == "AGPL-3.0-only", "Check skill license metadata")
+require(fields.keys() <= {"name", "description", "license", "metadata", "allowed-tools"},
+        "Check compatibility with the local skill validator")
+ui = dict(re.findall(r'(?m)^  (\w+): "(.+)"$', texts["agents/openai.yaml"]))
+require(bool(ui.get("display_name")) and 25 <= len(ui.get("short_description", "")) <= 64,
+        "Check display name and UI description")
+require("$" + skill in ui.get("default_prompt", ""), "Default prompt must name this skill")
+for size in ("icon_small", "icon_large"):
+    ref = ui.get(size, "")
+    require(ref.startswith("./assets/") and ref[2:] in files, "Missing UI icon")
+
 paper = texts["examples/first-run/paper.txt"]
 answers = json.loads(texts["examples/first-run/answers.json"])
 require(paper.splitlines()[0] == answers["title"], "Demo titles differ")

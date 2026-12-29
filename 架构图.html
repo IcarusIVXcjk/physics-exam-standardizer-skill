@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>试卷标准化 · 试卷工坊</title><style>
+  <title>物理试卷标准化 · 架构图</title><style>
  *{box-sizing:border-box}html{scroll-padding-top:64px}body{background:#e8eef5;margin:0;color:#1a2744;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
  header{position:sticky;top:0;z-index:3;background:#1a2744;color:white}nav{max-width:1552px;margin:auto;display:flex;align-items:center;gap:24px;padding:0 24px;white-space:nowrap;overflow:auto;height:56px}h1{font-size:16px;margin:0 auto 0 0}a{color:#f4f7fb;font-size:14px;text-decoration:none;display:block;padding:8px 4px;border-bottom:2px solid transparent}b{font:14px Consolas;color:#b7c3d4}a:hover,a:focus{border-color:white}
  main{max-width:1552px;margin:auto;padding:0 16px}section{margin:16px 0 32px}.diagram-container{overflow-x:auto;background:#f4f7fb;border:1px solid #b7c3d4}svg{display:block;width:100%;min-width:1280px}
  @media(max-width:1320px){main{padding:0}section{margin:0 0 16px}.diagram-container{border:0}}@media print{@page{size:landscape;margin:4mm}header{display:none}main,section{margin:0;padding:0}section+section{break-before:page}.diagram-container{border:0;overflow:visible}svg{min-width:0;width:100%}body{print-color-adjust:exact}}
- </style></head><body><header><nav><h1>试卷工坊　/　试卷标准化</h1><a href="#A1"><b>A–01</b> 制卷流程</a><a href="#A2"><b>A–02</b> 代码分工</a><a href="#A3"><b>A–03</b> 排版规则</a></nav></header><main><!-- A1 路径依据（节点 ID 与 draw.io 对应）
+ </style></head><body><header><nav><h1>物理试卷标准化</h1><a href="#A1"><b>A–01</b> 制卷流程</a><a href="#A2"><b>A–02</b> 代码分工</a><a href="#A3"><b>A–03</b> 排版规则</a></nav></header><main><!-- A1 路径依据（节点 ID 与 draw.io 对应）
 doc → input   scripts/run.py:23, scripts/build_editions.py:178
 pdf → input   scripts/run.py:24, SKILL.md:32
 im → input   scripts/run.py:18, scripts/build_editions.py:179
@@ -31,7 +31,7 @@ st → out   scripts/build_editions.py:219–224
 <text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
 <text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">程序核对结构和文件一致性。解法、图中关系和打印效果仍需对照原卷复核。</text>
 <text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
-<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">物理试卷标准化</text>
 <path d="M236 248 H256 Q264 248 264 256 V304 Q264 312 272 312 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
 <path d="M236 384 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
 <path d="M236 520 H256 Q264 520 264 512 V464 Q264 456 272 456 H296" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A1-arr)"/>
@@ -125,7 +125,7 @@ rep → deliver   scripts/deliver_docx.py:18–44
 <text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
 <text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">交付程序读取本批次的验收报告。四关未通过或文档改动后哈希不符，都会停止复制。</text>
 <text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
-<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">物理试卷标准化</text>
 <path d="M280 242 H308 Q316 242 316 250 V332 Q316 340 324 340 H352" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
 <path d="M280 432 H352" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
 <path d="M588 320 H616 Q624 320 624 312 V242 Q624 234 632 234 H664" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A2-arr)"/>
@@ -209,7 +209,7 @@ stud → card   scripts/build_editions.py:194–197, SKILL.md:49
 <text x="40" y="658" font-size="16" font-weight="700" fill="#1b4f9c" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">核对重点</text>
 <text x="144" y="658" font-size="16" font-weight="400" fill="#1a2744" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">两边都有自己的排版文件。改版时应分别核对参数、生成器和验收结果，避免两套输出产生差异。</text>
 <text x="40" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start">实线表示主要流向</text>
-<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">试卷工坊     /     试卷标准化</text>
+<text x="1240" y="692" font-size="12" font-weight="400" fill="#4a6285" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end">物理试卷标准化</text>
 <path d="M304 288 H332 Q340 288 340 296 V320 Q340 328 348 328 H376" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
 <path d="M304 496 H332 Q340 496 340 488 V464 Q340 456 348 456 H376" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>
 <path d="M620 328 H648 Q656 328 656 320 V296 Q656 288 664 288 H692" stroke="#3d4f72" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#A3-arr)"/>

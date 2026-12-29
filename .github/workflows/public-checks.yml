@@ -12,3 +12,23 @@ jobs:
           persist-credentials: false
       - name: Check source, demo, links and publication boundaries
         run: python3 -I -B .github/check_public.py
+      - name: Verify the command list from a separate working directory
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:DOCUMENT_PYTHON = (Get-Command python3 -CommandType Application | Select-Object -First 1).Source
+          $runner = Join-Path $env:GITHUB_WORKSPACE 'scripts/run.ps1'
+          Set-Location -LiteralPath $env:RUNNER_TEMP
+          $commands = & $runner --list
+          if ($LASTEXITCODE -ne 0) { throw 'Launcher failed' }
+          foreach ($name in 'doctor', 'build_editions', 'deliver_docx') {
+              if ($commands -notcontains $name) { throw "Missing command $name" }
+          }
+      - name: Parse the Windows demo without starting WPS
+        shell: pwsh
+        run: |
+          $file = (Resolve-Path -LiteralPath 'examples/first-run/try.ps1').Path
+          $tokens = $null
+          $errors = $null
+          [void][System.Management.Automation.Language.Parser]::ParseFile($file, [ref]$tokens, [ref]$errors)
+          if ($errors.Count) { throw ($errors.Message -join [Environment]::NewLine) }

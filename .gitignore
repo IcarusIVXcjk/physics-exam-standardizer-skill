@@ -26,6 +26,7 @@ Thumbs.db
 *.tiff
 *.webp
 *.png
+!assets/icon.png
 !assets/teacher.png
 !assets/student.png
 !assets/answer-sheet.png

@@ -1,0 +1,7 @@
+interface:
+  display_name: "物理试卷标准化"
+  short_description: "把物理试卷整理成可编辑的教师版和学生版，附逐题解析与空白答题卡"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/logo.svg"
+  brand_color: "#006D67"
+  default_prompt: "请用 $physics-exam-standardizer 核对这份物理试卷的页序和题图，列出疑点，确认后生成教师版和带答题卡的学生版 DOCX。"

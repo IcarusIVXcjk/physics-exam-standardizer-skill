@@ -1,7 +1,8 @@
 ---
 name: physics-exam-standardizer
 license: AGPL-3.0-only
-compatibility: Windows with PowerShell 7, Python 3.12 and WPS Writer COM. Scanned papers require local OCR models.
+metadata:
+  compatibility: "Windows, PowerShell 7, Python 3.12, WPS Writer COM. Scans require local OCR models."
 description: 把初高中学校物理考试卷的照片、扫描件、PDF 或 DOCX 整理成可在 Word 和 WPS 编辑、打印和存档的教师版和学生版 DOCX，含随题参考答案和学生手写答题卡。适用于纸质试卷转 Word、试卷标准化和制作空白答题卡。
 ---
 
@@ -10,6 +11,8 @@ description: 把初高中学校物理考试卷的照片、扫描件、PDF 或 DO
 [依赖与启动](环境.md) · [交互架构图](架构图.html) · [可编辑源图](架构图.drawio)
 
 把初高中物理原卷整理成可编辑、可打印的教师版和学生版 DOCX。两版从同一份标注生成，遵循[物理试卷排版标准](layout/排版标准.md)。内部干净题面只供核验。禁止把教师解析或学生答题卡当成题面。
+
+完整分页需要 Windows、PowerShell 7、Python 3.12 和 WPS 文字 COM。扫描件另需本地 OCR 模型。先按[环境说明](环境.md)检查当前终端的解释器和可用能力。
 
 ## 工作原则
 
