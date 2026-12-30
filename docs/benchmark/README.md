@@ -1,3 +1,5 @@
+[物理试卷标准化](../../README.zh-CN.md) · [English](../en/benchmark.md) | **简体中文**
+
 # 盲测 01 · 答案一致时，图和解析还可能出错吗？
 
 [下载英文离线报告](https://raw.githubusercontent.com/IcarusIVXcjk/physics-exam-standardizer-skill/main/docs/benchmark/index.html) · [查看 HTML 源文件](index.html) · [独立运行三题示例](../../examples/first-run/README.md)
@@ -30,4 +32,4 @@
 
 公开版只保留统计和技术分析。图形为新绘的解释性示意图，未收录试卷、原图、学生笔迹、原文件哈希或六份模型成品。读者无法靠该摘要独立重放这次盲测。[三题示例](../../examples/first-run/README.md)验证的是制卷流程。
 
-[返回首页](../../README.md)
+[返回首页](../../README.zh-CN.md)

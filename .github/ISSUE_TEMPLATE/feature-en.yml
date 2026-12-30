@@ -1,0 +1,17 @@
+name: Suggest a feature (English)
+description: Describe a teaching or layout need using an invented example.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is difficult today?
+      description: Use invented content only. Exclude student materials, real exam images and private logs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should change and how would you check it?
+    validations:
+      required: true

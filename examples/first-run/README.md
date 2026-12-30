@@ -1,3 +1,5 @@
+[物理试卷标准化](../../README.zh-CN.md) · [English](../../docs/en/quick-start.md) | **简体中文**
+
 # 三题试排
 
 在[安装并配置解释器](../../环境.md)后，从仓库根目录打开 PowerShell 7。先保存并关闭当前 WPS 文档，避免与分页进程冲突。

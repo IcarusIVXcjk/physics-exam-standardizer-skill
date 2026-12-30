@@ -1,0 +1,37 @@
+name: Report a problem (English)
+description: Reproduce a problem with an invented question or the bundled example.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use an invented question or the three-question demo.
+        Remove personal paths, names, school details, handwriting and credentials.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows, PowerShell, Python and WPS versions, plus the project commit if known.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with the bundled demo. Include any changes and the commands you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Identify the step and quote only the relevant, redacted error.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting
+      options:
+        - label: I have excluded real exams, student data, private paths and credentials.
+          required: true

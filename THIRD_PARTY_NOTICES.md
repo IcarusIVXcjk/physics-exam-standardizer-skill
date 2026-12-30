@@ -1,3 +1,5 @@
+[物理试卷标准化](README.zh-CN.md) · [English](docs/en/third-party.md) | **简体中文**
+
 # 第三方依赖与许可
 
 本仓库的原创代码、Skill 指令及排版规则采用 [AGPL-3.0-only](LICENSE)。下表对应 [Python 直接依赖清单](scripts/requirements.txt)，供安装和分发前核对。仓库不内置这些库、模型权重、操作系统或办公软件。

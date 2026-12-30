@@ -4,6 +4,7 @@ import struct
 from html.parser import HTMLParser
 import json
 from pathlib import PurePosixPath
+import posixpath
 import re
 import subprocess
 from urllib.parse import unquote
@@ -103,11 +104,51 @@ for name, oid in files.items():
             require(target in files or any(p.startswith(target + "/") for p in files),
                     f"Missing link target in {name}: {target}")
 
+# Keep the English reader guides paired with the original Chinese sources.
+pairs = {
+    "README.zh-CN.md": "README.md",
+    "环境.md": "docs/en/installation.md",
+    "examples/first-run/README.md": "docs/en/quick-start.md",
+    "docs/privacy.md": "docs/en/privacy.md",
+    "docs/benchmark/README.md": "docs/en/benchmark.md",
+    "THIRD_PARTY_NOTICES.md": "docs/en/third-party.md",
+    "layout/README.md": "docs/en/layout.md",
+    "layout/排版标准.md": "docs/en/typesetting.md",
+    "references/原卷识别和裁图.md": "docs/en/figures.md",
+    "references/标注与公式.md": "docs/en/annotation.md",
+    "references/双版作业清单.md": "docs/en/answers.md",
+    "SKILL.md": "docs/en/workflow.md"
+}
+for zh, en in pairs.items():
+    for source, target in ((zh, en), (en, zh)):
+        require(source in texts, f"Missing language edition: {source}")
+        link = posixpath.relpath(target, posixpath.dirname(source) or ".")
+        require(f"]({link})" in texts[source], f"Missing language switch from {source} to {target}")
+
+
+def examples(path, language):
+    return re.findall(r"~~~" + language + r"\n(.*?)\n~~~", texts[path], re.S)
+
+
+for source, language in (("环境.md", "powershell"), ("references/双版作业清单.md", "json")):
+    original = examples(source, language)
+    require(original and original == examples(pairs[source], language),
+            f"Keep {language} examples in sync with {source}")
+    if language == "json":
+        for block in original:
+            json.loads(block)
+
+
 # The repository uses single-line values and one nested metadata block.
 parts = texts["SKILL.md"].split("---", 2)
 require(len(parts) == 3 and not parts[0].strip(), "Missing skill frontmatter")
 fields = dict(re.findall(r"(?m)^([a-z-]+):[ \t]*(.*)$", parts[1]))
 skill = "physics-exam-standardizer"
+require([path for path in files if PurePosixPath(path).name == "SKILL.md"] == ["SKILL.md"],
+        "Keep a single skill entry point")
+description = fields.get("description", "")
+require(re.search(r"[\u4e00-\u9fff]", description) and re.search(r"[A-Za-z]{5,}", description),
+        "Keep Chinese and English discovery text")
 require(fields.get("name") == skill, "Skill name must match the installation directory")
 require(0 < len(fields.get("description", "").strip()) <= 1024, "Check skill description")
 require(fields.get("license") == "AGPL-3.0-only", "Check skill license metadata")
